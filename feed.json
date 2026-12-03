@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T23:15:48.007326+00:00",
+  "generatedAt": "2026-12-03T23:02:29.275426+00:00",
   "notices": [
     {
       "postId": "18110068523525335",
@@ -512,31 +512,6 @@
         "translatedAt": "2026-10-23T15:43:54.003522+00:00",
         "postEdit": {
           "reviewedAt": "2026-10-23T15:46:04.860452+00:00",
-          "reason": "Checked against Japanese source: month/unit wording, maker room attribution and source account spelling. No event schedule inferred."
-        }
-      }
-    },
-    {
-      "postId": "17923405995425543",
-      "account": "craft.apartment.nippori",
-      "title": "いつもご覧いただきありがとうございます☺︎",
-      "description": "いつもご覧いただきありがとうございます☺︎\n\n明日9/20(日)〜23(水)はお休みをいただきます。\n\n店内イベント「あみもの・あみぐるみフェス」と\nマダムパプリカ madam_paprika611 様によるポップアップは9/26(土)までの開催となります！\nまだまだ素敵な作品が揃っていますので、ぜひお立ち寄りください✨\n\n9/29(火)からは\n203号室のBOOOOOOO booooooo.co 様によるポップアップが始まります\nこちらもぜひお楽しみに🌟\n\n#craftapartment日暮里 \n#レンタルボックス \n#日暮里繊維街 \n#編み物\n#がま口",
-      "captionStatus": "complete",
-      "sourceUrl": "https://www.instagram.com/p/DddKu7qE0kO/",
-      "postedAt": "2026-09-19T04:36:53+00:00",
-      "publicUntil": "2026-12-03T04:36:53+00:00",
-      "translation": {
-        "version": 1,
-        "provider": "google-cloud-translation-basic",
-        "model": "nmt",
-        "sourceLanguage": "ja",
-        "targetLanguage": "en",
-        "sourceHash": "20888e994495ab6688e82af1512e383bfc7013914c49642c4a14d3079c44e001",
-        "title": "Thank you for always watching! ☺︎",
-        "description": "Thank you for always watching! ☺︎\n\nWe will be closed from tomorrow 9/20 (Sun) to 23 (Wed).\n\nThe in-store event \"Knitting & Amigurumi Festival\" and\nthe pop-up shop by Madam Paprika (madam_paprika611) will run until 9/26 (Sat)!\n\nThere are still many wonderful works available, so please stop by! ✨\n\nFrom 9/29 (Tue),\n\na pop-up shop by BOOOOOOO (booooooo.co), the maker from Room 203, will begin.\nPlease look forward to it! 🌟\n\n#craftapartmentNippori\n#rentalbox\n#NipporiTextileTown\n#knitting\n#coinpurse",
-        "translatedAt": "2026-10-23T15:43:54.003522+00:00",
-        "postEdit": {
-          "reviewedAt": "2026-10-23T15:46:04.860489+00:00",
           "reason": "Checked against Japanese source: month/unit wording, maker room attribution and source account spelling. No event schedule inferred."
         }
       }
