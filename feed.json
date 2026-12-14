@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T23:02:18.384996+00:00",
+  "generatedAt": "2026-12-14T23:03:00.767329+00:00",
   "notices": [
     {
       "postId": "17916553473473928",
@@ -345,77 +345,6 @@
         "translatedAt": "2026-10-23T15:43:54.003522+00:00",
         "postEdit": {
           "reviewedAt": "2026-10-23T15:46:04.860254+00:00",
-          "reason": "Checked against Japanese source: month/unit wording, maker room attribution and source account spelling. No event schedule inferred."
-        }
-      }
-    },
-    {
-      "postId": "18112758326038131",
-      "account": "craft.apartment.nippori",
-      "title": "👻店内イベント🌟",
-      "description": "👻店内イベント🌟\n\n「Craft Halloween」開催中です\n作家様による個性豊かな手づくりのハロウィン雑貨が集まりました！\n\n見ているだけでワクワク♪\nぜひクラフトアパートメントで\nハロウィンの雰囲気を味わってください🎃\n\n皆さまのご来店を心よりお待ちしております☺︎\n\n◆❖◇◇❖◆◆❖◇◇❖◆◆❖◇◇❖\nCraft Apartment 日暮里\n〒116-0014  東京都荒川区東日暮里6-17-8\n営業時間　11:00〜17:00　\n定休日　日曜・祝日\n◆❖◇◇❖◆◆❖◇◇❖◆◆❖◇◇❖\n\n#ハロウィン\n#ハロウィン雑貨\n#ハンドメイド\n#日暮里繊維街\n#craftapartment日暮里",
-      "captionStatus": "complete",
-      "sourceUrl": "https://www.instagram.com/p/Dd5sG8eE7gL/",
-      "postedAt": "2026-09-30T06:27:16+00:00",
-      "publicUntil": "2026-12-14T06:27:16+00:00",
-      "translation": {
-        "version": 1,
-        "provider": "google-cloud-translation-basic",
-        "model": "nmt",
-        "sourceLanguage": "ja",
-        "targetLanguage": "en",
-        "sourceHash": "7408fbc20082c3b5ceac597d8629e19afd694d69006b5e018e72e0a7bd0d543a",
-        "title": "👻In-store event🌟",
-        "description": "👻In-Store Event🌟\n\n\"Craft Halloween\" is now underway!\nA collection of unique, handmade Halloween goods by various artists!\n\nJust looking at them is exciting♪\nPlease come and experience the Halloween atmosphere at Craft Apartment🎃\n\nWe look forward to your visit☺︎\n\n◆❖◇◇❖◆◆❖◇◇❖◆◆❖◇◇❖\nCraft Apartment Nippori\n〒116-0014 Higashi-Nippori, Arakawa-ku, Tokyo 6-17-8\nBusiness Hours 11:00〜17:00\nClosed: Sundays and public holidays\n◆❖◇◇❖◆◆❖◇◇❖◆◆❖◇◇❖\n\n#Halloween\n#HalloweenGoods\n#Handmade\n#NipporiTextileTown\n#craftapartmentNippori",
-        "translatedAt": "2026-10-23T15:43:54.003522+00:00"
-      }
-    },
-    {
-      "postId": "18078490139379249",
-      "account": "craft.apartment.nippori",
-      "title": "\\ポップアップ/",
-      "description": "\\ポップアップ/\n\n本日より203号室のBOOOOOOO booooooo.co 様によるポップアップ\n『red white blue sometime pink』がはじまりました🌼\n\nタイトルのとおり、赤、白、青、ピンクのあみぐるみや\nぬいぐるみ、布小物が集まりました。\n細部までこだわりの詰まった作品ばかりです。\n一点一点個性的で、心をキュッとくすぐられるような可愛らしさがあります。\nぜひじっくりご覧ください☺️\n\nあみぐるみの大きさも様々で、2cmほどの小さいものから、30cm超えの大きなものまで！\n小さなあみぐるみは、大きなあみぐるみと組み合わせたり、お持ちのぬいぐるみやドールと合わせるのもオススメとのこと🧸\n\nクマ、アヒル、わんこ、ウサギなど\n動物たちのおしゃべりが聞こえてきそうなほど、わくわく楽しい空間になっています♪\nBOOOOOOOさんならではの世界観をお楽しみください🌳\n\n10/3(土)までの開催です。\nご来店を心よりお待ちしております☺︎\n\n◆❖◇◇❖◆◆❖◇◇❖◆◆❖◇◇❖\nCraft Apartment 日暮里\n〒116-0014  東京都荒川区東日暮里6-17-8\n営業時間　11:00〜17:00　\n定休日　日曜・祝日\n◆❖◇◇❖◆◆❖◇◇❖◆◆❖◇◇❖\n\n#あみぐるみ\n#ぬいぐるみ\n#布小物\n#ハンドメイド\n#日暮里繊維街",
-      "captionStatus": "complete",
-      "sourceUrl": "https://www.instagram.com/p/Dd3UMK7k3D6/",
-      "postedAt": "2026-09-29T08:19:47+00:00",
-      "publicUntil": "2026-12-13T08:19:47+00:00",
-      "translation": {
-        "version": 1,
-        "provider": "google-cloud-translation-basic",
-        "model": "nmt",
-        "sourceLanguage": "ja",
-        "targetLanguage": "en",
-        "sourceHash": "5419e729020e36d6a42d4ad29f6f89801dd9de3d488028bb1fcdb05bba14f841",
-        "title": "Pop-up",
-        "description": "Pop-up Shop!\n\nStarting today, the pop-up shop \"red white blue sometime pink\" by BOOOOOOO (booooooo.co), the maker from Room 203, has begun!\n\nAs the title suggests, it features amigurumi, stuffed animals, and fabric accessories in red, white, blue, and pink.\n\nEach piece is meticulously crafted with attention to detail.\n\nEach item is unique and possesses an irresistible cuteness that will tug at your heartstrings.\n\nPlease take your time to browse! ☺️\n\nThe amigurumi come in various sizes, from small ones around 2cm to large ones exceeding 30cm!\n\nThese small amigurumi are recommended for combining with larger amigurumi, or with your existing stuffed animals and dolls 🧸\n\nBears, ducks, dogs, rabbits, and more\nThe space is so exciting and fun, you can almost hear the animals chatting!\nEnjoy BOOOOOOO's unique world 🌳\n\nThe event runs until Saturday, 10/3.\n\nWe look forward to your visit! ☺︎\n\n◆❖◇◇❖◆◆❖◇◇❖◆◆❖◇◇❖\nCraft Apartment Nippori\n〒116-0014 Higashi-Nippori, Arakawa-ku, Tokyo 6-17-8\nBusiness Hours 11:00〜17:00\nClosed: Sundays and public holidays\n◆❖◇◇❖◆◆❖◇◇❖◆◆❖◇◇❖\n\n#amigurumi\n#stuffedanimals\n#fabricaccessories\n#handmade\n#NipporiTextileTown",
-        "translatedAt": "2026-10-23T15:43:54.003522+00:00",
-        "postEdit": {
-          "reviewedAt": "2026-10-23T15:46:04.860302+00:00",
-          "reason": "Checked against Japanese source: month/unit wording, maker room attribution and source account spelling. No event schedule inferred."
-        }
-      }
-    },
-    {
-      "postId": "18630033520029703",
-      "account": "craft.apartment.nippori",
-      "title": "\\ワークショップ展示/",
-      "description": "\\ワークショップ展示/\n\n10月の日暮里繊維街ワークショップの作品見本を\n会場の「ふらっとにっぽり」さんの1階スペースにて展示中です。\n\n繊維街へお立ち寄りの際は、ぜひ「ふらっとにっぽり」でホッと一息つきながら\n展示もご覧いただけたら嬉しいです😊\n\n●満席のおしらせ\n「家庭用ミシンで作るスカート風ワイドパンツ」　10/3(土) 満席\n「リバティで作る基本のがま口」　10/23(金) 13:30 満席\n\n〈予約・お問合せ〉\nCraft Apartment (クラフトアパートメント)日暮里\n店頭、電話、インスタグラムDMにて承ります。\n住所　荒川区東日暮里6-17-8\n営業時間　11:00〜17:00(日曜・祝日定休)\nTEL 080-7063-5799(営業日の10:30〜17:30)\n\n〈開催場所〉\nふらっとにっぽり (荒川区立日暮里地域活性施設)\n住所　荒川区東日暮里6-17-6\n\n〈主催〉\n荒川区、東京日暮里繊維卸共同組合\n\n#日暮里繊維街ワークショップ\n#ふらっとにっぽり\n#ワークショップ\n#日暮里繊維街\n#nipporifabrictown",
-      "captionStatus": "complete",
-      "sourceUrl": "https://www.instagram.com/p/Dd22Kt9EzPq/",
-      "postedAt": "2026-09-29T03:57:26+00:00",
-      "publicUntil": "2026-12-13T03:57:26+00:00",
-      "translation": {
-        "version": 1,
-        "provider": "google-cloud-translation-basic",
-        "model": "nmt",
-        "sourceLanguage": "ja",
-        "targetLanguage": "en",
-        "sourceHash": "7c7b93b292ba8440dc7ab5be06e0014d9dd807616de49e1e70d3022022ef6332",
-        "title": "Workshop Exhibition",
-        "description": "Workshop Exhibition/\n\nSample works from the October Nippori Textile Town workshops are currently on display on the 1st floor of the venue, \"Furatto Nippori.\"\n\nWhen you visit the Textile Town, we would be delighted if you could take a break at \"Furatto Nippori\" and enjoy the exhibition! 😊\n\n●Fully Booked Notice\n\"Skirt-Style Wide Pants Made with a Home Sewing Machine\" 10/3 (Sat) Fully Booked\n\"Basic Coin Purse Made with Liberty Fabric\" 10/23 (Fri) 13:30 Fully Booked\n\n〈Reservations & Inquiries〉\nCraft Apartment Nippori\nReservations are accepted in-store, by phone, and via Instagram DM.\n\nAddress: Higashi-Nippori, Arakawa-ku 6-17-8\nBusiness Hours: 11:00〜17:00 (Closed Sundays and public holidays)\nTEL: 080-7063-5799 (10:30〜17:30 on business days)\n\n〈Venue〉\nFuratto Nippori (Arakawa-ku Nippori Community Revitalization Facility)\nAddress: Higashi-Nippori, Arakawa-ku 6-17-6\n\n〈Organizer〉\nArakawa-ku, Tokyo Nippori Textile Wholesale Cooperative\n\n#NipporiFabricTownWorkshop\n#FlatNippori\n#Workshop\n#NipporiFabricTown\n#nipporifabrictown",
-        "translatedAt": "2026-10-23T15:43:54.003522+00:00",
-        "postEdit": {
-          "reviewedAt": "2026-10-23T15:46:04.860331+00:00",
           "reason": "Checked against Japanese source: month/unit wording, maker room attribution and source account spelling. No event schedule inferred."
         }
       }
